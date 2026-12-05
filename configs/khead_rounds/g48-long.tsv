@@ -1,0 +1,12 @@
+# 11 個一般比對頭：每位訓練棋手 48 盤（--host-moves --more-moves）。每列：名字<TAB>kg_head train 的參數。
+g48-k2	--seed 0 --steps 6000 --save-steps 2000,3000,4000,5000,6000 --host-moves --more-moves runs/20261117-015346_khead-more-ma-k2
+g48-k3b	--crop 24,96 --mixup 0.4 --seed 0 --steps 10000 --save-steps 3000,4000,6000,8000,10000 --host-moves --more-moves runs/20261117-015346_khead-more-ma-k2
+g48-k3c	--crop 24,96 --dim 256 --seed 0 --steps 10000 --save-steps 3000,4000,6000,8000,10000 --host-moves --more-moves runs/20261117-015346_khead-more-ma-k2
+g48-k4p	--crop 24,96 --mixup 0.4 --seed 0 --players 128 --steps 10000 --save-steps 3000,4000,6000,8000,10000 --host-moves --more-moves runs/20261117-015346_khead-more-ma-k2
+g48-k4m	--crop 24,96 --mixup 1.0 --seed 0 --steps 10000 --save-steps 3000,4000,6000,8000,10000 --host-moves --more-moves runs/20261117-015346_khead-more-ma-k2
+g48-k4s1	--crop 24,96 --mixup 0.4 --seed 1 --steps 10000 --save-steps 3000,4000,6000,8000,10000 --host-moves --more-moves runs/20261117-015346_khead-more-ma-k2
+g48-k4s2	--crop 24,96 --mixup 0.4 --seed 2 --steps 10000 --save-steps 3000,4000,6000,8000,10000 --host-moves --more-moves runs/20261117-015346_khead-more-ma-k2
+g48-k6s3	--crop 24,96 --mixup 0.4 --seed 3 --steps 10000 --save-steps 3000,4000,6000,8000,10000 --host-moves --more-moves runs/20261117-015346_khead-more-ma-k2
+g48-k6p4	--crop 24,96 --mixup 0.4 --seed 4 --players 128 --steps 10000 --save-steps 3000,4000,6000,8000,10000 --host-moves --more-moves runs/20261117-015346_khead-more-ma-k2
+g48-k6d5	--crop 24,96 --mixup 0.4 --seed 5 --dim 256 --steps 10000 --save-steps 3000,4000,6000,8000,10000 --host-moves --more-moves runs/20261117-015346_khead-more-ma-k2
+g48-k6pm6	--crop 24,96 --mixup 1.0 --seed 6 --players 128 --steps 10000 --save-steps 3000,4000,6000,8000,10000 --host-moves --more-moves runs/20261117-015346_khead-more-ma-k2

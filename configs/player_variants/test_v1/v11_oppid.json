@@ -1,0 +1,34 @@
+{
+ "label": "v11-oppid",
+ "note": "前 10 名名單用的組合：tilt 成員（份量 6）、每池 4 個官方候選加訓頭；Public 池另加對手下法相似度（opp_lse，份量 0.25）。",
+ "matrices": {
+  "tilt": {
+   "file": "runs/e34-tilt-test/tilt_test.npz",
+   "weight": 6.0
+  }
+ },
+ "pools": {
+  "pub2": {
+   "heads": {
+    "e25k71p0f0": 1.0,
+    "e25k71p0f5": 1.0,
+    "e25t74p0f0": 1.0,
+    "e25t74p0f5": 1.0
+   },
+   "matrices": {
+    "oppid": {
+     "file": "runs/20261121-184124_a0292-test-e46/opp_lse_test.npz",
+     "weight": 0.25
+    }
+   }
+  },
+  "priv2": {
+   "heads": {
+    "e25k71p1f0": 1.0,
+    "e25k71p1f5": 1.0,
+    "e25t74p1f0": 1.0,
+    "e25t74p1f5": 1.0
+   }
+  }
+ }
+}

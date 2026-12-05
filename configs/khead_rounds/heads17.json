@@ -1,0 +1,70 @@
+{
+ "g48-k3b-lr": {
+  "path": "runs/20261118-035534_player_g48-k3b-final-move-final-s0/step8000.pth",
+  "feat_head": "head"
+ },
+ "g48-k3c-lr": {
+  "path": "runs/20261118-041928_player_g48-k3c-final-move-final-s0/step8000.pth",
+  "feat_head": "head2"
+ },
+ "g48-k2-lr": {
+  "path": "runs/20261118-033903_player_g48-k2-final-move-final-s0/step5000.pth",
+  "feat_head": "head3"
+ },
+ "g48-k4p-lr": {
+  "path": "runs/20261118-044003_player_g48-k4p-final-move-final-s0/step4000.pth",
+  "feat_head": "head4"
+ },
+ "g48-k4m-lr": {
+  "path": "runs/20261118-051758_player_g48-k4m-final-move-final-s0/step8000.pth",
+  "feat_head": "head5"
+ },
+ "g48-k4s1-lr": {
+  "path": "runs/20261118-053836_player_g48-k4s1-final-move-final-s1/step10000.pth",
+  "feat_head": "head6"
+ },
+ "g48-k4s2-lr": {
+  "path": "runs/20261118-055851_player_g48-k4s2-final-move-final-s2/step10000.pth",
+  "feat_head": "head7"
+ },
+ "g48-k6s3-lr": {
+  "path": "runs/20261118-061928_player_g48-k6s3-final-move-final-s3/step8000.pth",
+  "feat_head": "head8"
+ },
+ "g48-k6p4-lr": {
+  "path": "runs/20261118-064033_player_g48-k6p4-final-move-final-s4/step6000.pth",
+  "feat_head": "head9"
+ },
+ "g48-k6d5-lr": {
+  "path": "runs/20261118-072028_player_g48-k6d5-final-move-final-s5/step10000.pth",
+  "feat_head": "head10"
+ },
+ "g48-k6pm6-lr": {
+  "path": "runs/20261118-074908_player_g48-k6pm6-final-move-final-s6/step4000.pth",
+  "feat_head": "head11"
+ },
+ "g48t-t21-lr": {
+  "path": "runs/20261119-074801_player_g48t-t21-final-move-final-s21/step10000.pth",
+  "feat_head": "head12"
+ },
+ "g48t-t22-lr": {
+  "path": "runs/20261119-082216_player_g48t-t22-final-move-final-s22/step8000.pth",
+  "feat_head": "head13"
+ },
+ "g48t-t23-lr": {
+  "path": "runs/20261119-085329_player_g48t-t23-final-move-final-s23/step10000.pth",
+  "feat_head": "head14"
+ },
+ "g48t-n24-lr": {
+  "path": "runs/20261119-092825_player_g48t-n24-final-move-final-s24/step10000.pth",
+  "feat_head": "head15"
+ },
+ "g48t-n25-lr": {
+  "path": "runs/20261119-100624_player_g48t-n25-final-move-final-s25/step8000.pth",
+  "feat_head": "head16"
+ },
+ "g48t-n26-lr": {
+  "path": "runs/20261119-104441_player_g48t-n26-final-move-final-s26/step10000.pth",
+  "feat_head": "head17"
+ }
+}

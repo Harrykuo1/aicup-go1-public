@@ -1,0 +1,4 @@
+# 偽標籤比對頭（2 個）：和 e25.tsv 的 e25-k71 同一組參數，另外加上新題題目棋（--unlab-moves）與多盤題的偽標籤
+# （--ext-extra，analysis/qpl_labels.py 產生）。每列：名字<TAB>kg_head train 的參數。
+e94-qpl-p0f0	--crop 24,96 --mixup 0.4 --seed 71 --steps 10000 --save-steps 10000 --host-moves --more-moves runs/20261117-015346_khead-more-ma-k2 --ext-moves runs/official2-moves --ext-pool 0 --ext-holdout 0 --ext-short --unlab-moves runs/official2-questions --ext-extra configs/khead_rounds/e94_qpl_f0.json
+e94-qpl-p0f5	--crop 24,96 --mixup 0.4 --seed 71 --steps 10000 --save-steps 10000 --host-moves --more-moves runs/20261117-015346_khead-more-ma-k2 --ext-moves runs/official2-moves --ext-pool 0 --ext-holdout 5 --ext-short --unlab-moves runs/official2-questions --ext-extra configs/khead_rounds/e94_qpl_f5.json

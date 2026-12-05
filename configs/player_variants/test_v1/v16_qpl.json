@@ -1,0 +1,264 @@
+{
+ "label": "v16-qpl",
+ "note": "最後一版的成員與份量（依盤數分接、二次排序與照題型排除另見 v16_qpl_typed.json）。",
+ "matrices": {
+  "tilt": {
+   "file": "runs/e34-tilt-test/tilt_test.npz",
+   "weight": 6.0
+  }
+ },
+ "pools": {
+  "pub2": {
+   "heads": {
+    "e25t74p0f0": 1.0,
+    "e25t74p0f5": 1.0
+   },
+   "matrices": {
+    "e94qplp0f0": {
+     "file": "runs/e0194-test/heads/e94qplp0f0.npz",
+     "weight": 1.0
+    },
+    "e94qplp0f5": {
+     "file": "runs/e0194-test/heads/e94qplp0f5.npz",
+     "weight": 1.0
+    },
+    "oppid": {
+     "file": "runs/20261121-184124_a0292-test-e46/opp_lse_test.npz",
+     "weight": 0.25
+    },
+    "e66-e39opp": {
+     "file": "runs/20261122-110432_e66-test/e39opp/tilt_test.npz",
+     "weight": 0.375
+    },
+    "e66-e39mid": {
+     "file": "runs/20261122-110432_e66-test/e39mid/tilt_test.npz",
+     "weight": 0.5
+    },
+    "e66-e43bil": {
+     "file": "runs/20261122-110432_e66-test/e43/bilinear/pref_test.npz",
+     "weight": 1.0
+    },
+    "e66-e59pm": {
+     "file": "runs/20261122-110432_e66-test/e5960/pm_k32.npz",
+     "weight": 0.125
+    },
+    "e66-e60pmt": {
+     "file": "runs/20261122-110432_e66-test/e5960/pmt.npz",
+     "weight": 0.125
+    },
+    "e82sur-g48-k2": {
+     "file": "runs/e0182-sur-test/sur/g48-k2-lr.npz",
+     "weight": 0.40909090909090906
+    },
+    "e82sur-g48-k3b": {
+     "file": "runs/e0182-sur-test/sur/g48-k3b-lr.npz",
+     "weight": 0.40909090909090906
+    },
+    "e82sur-g48-k3c": {
+     "file": "runs/e0182-sur-test/sur/g48-k3c-lr.npz",
+     "weight": 0.40909090909090906
+    },
+    "e82sur-g48-k4m": {
+     "file": "runs/e0182-sur-test/sur/g48-k4m-lr.npz",
+     "weight": 0.40909090909090906
+    },
+    "e82sur-g48-k4p": {
+     "file": "runs/e0182-sur-test/sur/g48-k4p-lr.npz",
+     "weight": 0.40909090909090906
+    },
+    "e82sur-g48-k4s1": {
+     "file": "runs/e0182-sur-test/sur/g48-k4s1-lr.npz",
+     "weight": 0.40909090909090906
+    },
+    "e82sur-g48-k4s2": {
+     "file": "runs/e0182-sur-test/sur/g48-k4s2-lr.npz",
+     "weight": 0.40909090909090906
+    },
+    "e82sur-g48-k6d5": {
+     "file": "runs/e0182-sur-test/sur/g48-k6d5-lr.npz",
+     "weight": 0.40909090909090906
+    },
+    "e82sur-g48-k6p4": {
+     "file": "runs/e0182-sur-test/sur/g48-k6p4-lr.npz",
+     "weight": 0.40909090909090906
+    },
+    "e82sur-g48-k6pm6": {
+     "file": "runs/e0182-sur-test/sur/g48-k6pm6-lr.npz",
+     "weight": 0.40909090909090906
+    },
+    "e82sur-g48-k6s3": {
+     "file": "runs/e0182-sur-test/sur/g48-k6s3-lr.npz",
+     "weight": 0.40909090909090906
+    },
+    "e82sur-g48t-t21": {
+     "file": "runs/e0182-sur-test/sur/g48t-t21-lr.npz",
+     "weight": 0.75
+    },
+    "e82sur-g48t-t22": {
+     "file": "runs/e0182-sur-test/sur/g48t-t22-lr.npz",
+     "weight": 0.75
+    },
+    "e82sur-g48t-t23": {
+     "file": "runs/e0182-sur-test/sur/g48t-t23-lr.npz",
+     "weight": 0.75
+    },
+    "e82sur-g48t-n24": {
+     "file": "runs/e0182-sur-test/sur/g48t-n24-lr.npz",
+     "weight": 0.75
+    },
+    "e82sur-g48t-n25": {
+     "file": "runs/e0182-sur-test/sur/g48t-n25-lr.npz",
+     "weight": 0.75
+    },
+    "e82sur-g48t-n26": {
+     "file": "runs/e0182-sur-test/sur/g48t-n26-lr.npz",
+     "weight": 0.75
+    },
+    "e86maxsim": {
+     "file": "runs/e0186-gate/maxsim_test_k12.npz",
+     "weight": 1.5
+    }
+   },
+   "weights": {
+    "g48-k2-lr": 0.13636363636363635,
+    "g48-k3b-lr": 0.13636363636363635,
+    "g48-k3c-lr": 0.13636363636363635,
+    "g48-k4m-lr": 0.13636363636363635,
+    "g48-k4p-lr": 0.13636363636363635,
+    "g48-k4s1-lr": 0.13636363636363635,
+    "g48-k4s2-lr": 0.13636363636363635,
+    "g48-k6d5-lr": 0.13636363636363635,
+    "g48-k6p4-lr": 0.13636363636363635,
+    "g48-k6pm6-lr": 0.13636363636363635,
+    "g48-k6s3-lr": 0.13636363636363635,
+    "g48t-t21-lr": 0.25,
+    "g48t-t22-lr": 0.25,
+    "g48t-t23-lr": 0.25,
+    "g48t-n24-lr": 0.25,
+    "g48t-n25-lr": 0.25,
+    "g48t-n26-lr": 0.25
+   }
+  },
+  "priv2": {
+   "heads": {
+    "e25k71p1f0": 1.0,
+    "e25k71p1f5": 1.0,
+    "e25t74p1f0": 1.0,
+    "e25t74p1f5": 1.0
+   },
+   "matrices": {
+    "e66-e39opp": {
+     "file": "runs/20261122-110432_e66-test/e39opp/tilt_test.npz",
+     "weight": 0.375
+    },
+    "e66-e39mid": {
+     "file": "runs/20261122-110432_e66-test/e39mid/tilt_test.npz",
+     "weight": 0.5
+    },
+    "e66-e43bil": {
+     "file": "runs/20261122-110432_e66-test/e43/bilinear/pref_test.npz",
+     "weight": 1.0
+    },
+    "e66-e59pm": {
+     "file": "runs/20261122-110432_e66-test/e5960/pm_k4.npz",
+     "weight": 0.125
+    },
+    "e66-e60pmt": {
+     "file": "runs/20261122-110432_e66-test/e5960/pmt.npz",
+     "weight": 0.125
+    },
+    "e82sur-g48-k2": {
+     "file": "runs/e0182-sur-test/sur/g48-k2-lr.npz",
+     "weight": 0.40909090909090906
+    },
+    "e82sur-g48-k3b": {
+     "file": "runs/e0182-sur-test/sur/g48-k3b-lr.npz",
+     "weight": 0.40909090909090906
+    },
+    "e82sur-g48-k3c": {
+     "file": "runs/e0182-sur-test/sur/g48-k3c-lr.npz",
+     "weight": 0.40909090909090906
+    },
+    "e82sur-g48-k4m": {
+     "file": "runs/e0182-sur-test/sur/g48-k4m-lr.npz",
+     "weight": 0.40909090909090906
+    },
+    "e82sur-g48-k4p": {
+     "file": "runs/e0182-sur-test/sur/g48-k4p-lr.npz",
+     "weight": 0.40909090909090906
+    },
+    "e82sur-g48-k4s1": {
+     "file": "runs/e0182-sur-test/sur/g48-k4s1-lr.npz",
+     "weight": 0.40909090909090906
+    },
+    "e82sur-g48-k4s2": {
+     "file": "runs/e0182-sur-test/sur/g48-k4s2-lr.npz",
+     "weight": 0.40909090909090906
+    },
+    "e82sur-g48-k6d5": {
+     "file": "runs/e0182-sur-test/sur/g48-k6d5-lr.npz",
+     "weight": 0.40909090909090906
+    },
+    "e82sur-g48-k6p4": {
+     "file": "runs/e0182-sur-test/sur/g48-k6p4-lr.npz",
+     "weight": 0.40909090909090906
+    },
+    "e82sur-g48-k6pm6": {
+     "file": "runs/e0182-sur-test/sur/g48-k6pm6-lr.npz",
+     "weight": 0.40909090909090906
+    },
+    "e82sur-g48-k6s3": {
+     "file": "runs/e0182-sur-test/sur/g48-k6s3-lr.npz",
+     "weight": 0.40909090909090906
+    },
+    "e82sur-g48t-t21": {
+     "file": "runs/e0182-sur-test/sur/g48t-t21-lr.npz",
+     "weight": 0.75
+    },
+    "e82sur-g48t-t22": {
+     "file": "runs/e0182-sur-test/sur/g48t-t22-lr.npz",
+     "weight": 0.75
+    },
+    "e82sur-g48t-t23": {
+     "file": "runs/e0182-sur-test/sur/g48t-t23-lr.npz",
+     "weight": 0.75
+    },
+    "e82sur-g48t-n24": {
+     "file": "runs/e0182-sur-test/sur/g48t-n24-lr.npz",
+     "weight": 0.75
+    },
+    "e82sur-g48t-n25": {
+     "file": "runs/e0182-sur-test/sur/g48t-n25-lr.npz",
+     "weight": 0.75
+    },
+    "e82sur-g48t-n26": {
+     "file": "runs/e0182-sur-test/sur/g48t-n26-lr.npz",
+     "weight": 0.75
+    },
+    "e86maxsim": {
+     "file": "runs/e0186-gate/maxsim_test_k12.npz",
+     "weight": 1.0
+    }
+   },
+   "weights": {
+    "g48-k2-lr": 0.13636363636363635,
+    "g48-k3b-lr": 0.13636363636363635,
+    "g48-k3c-lr": 0.13636363636363635,
+    "g48-k4m-lr": 0.13636363636363635,
+    "g48-k4p-lr": 0.13636363636363635,
+    "g48-k4s1-lr": 0.13636363636363635,
+    "g48-k4s2-lr": 0.13636363636363635,
+    "g48-k6d5-lr": 0.13636363636363635,
+    "g48-k6p4-lr": 0.13636363636363635,
+    "g48-k6pm6-lr": 0.13636363636363635,
+    "g48-k6s3-lr": 0.13636363636363635,
+    "g48t-t21-lr": 0.25,
+    "g48t-t22-lr": 0.25,
+    "g48t-t23-lr": 0.25,
+    "g48t-n24-lr": 0.25,
+    "g48t-n25-lr": 0.25,
+    "g48t-n26-lr": 0.25
+   }
+  }
+ }
+}

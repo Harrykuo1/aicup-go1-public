@@ -1,0 +1,7 @@
+# 6 個時序比對頭：每位訓練棋手 48 盤；t21～t23 用手數位置，n24～n26 不用。每列：名字<TAB>kg_head train 的參數。
+g48t-t21	--crop 24,96 --mixup 0.4 --seed 21 --temporal 2 --steps 10000 --save-steps 3000,4000,6000,8000,10000 --host-moves --more-moves runs/20261117-015346_khead-more-ma-k2
+g48t-t22	--crop 24,96 --mixup 0.4 --seed 22 --temporal 2 --steps 10000 --save-steps 3000,4000,6000,8000,10000 --host-moves --more-moves runs/20261117-015346_khead-more-ma-k2
+g48t-t23	--crop 24,96 --mixup 0.4 --seed 23 --temporal 2 --steps 10000 --save-steps 3000,4000,6000,8000,10000 --host-moves --more-moves runs/20261117-015346_khead-more-ma-k2
+g48t-n24	--crop 24,96 --mixup 0.4 --seed 24 --temporal 2 --no-tpos --steps 10000 --save-steps 3000,4000,6000,8000,10000 --host-moves --more-moves runs/20261117-015346_khead-more-ma-k2
+g48t-n25	--crop 24,96 --mixup 0.4 --seed 25 --temporal 2 --no-tpos --steps 10000 --save-steps 3000,4000,6000,8000,10000 --host-moves --more-moves runs/20261117-015346_khead-more-ma-k2
+g48t-n26	--crop 24,96 --mixup 0.4 --seed 26 --temporal 2 --no-tpos --steps 10000 --save-steps 3000,4000,6000,8000,10000 --host-moves --more-moves runs/20261117-015346_khead-more-ma-k2

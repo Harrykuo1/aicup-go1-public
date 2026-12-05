@@ -1,0 +1,23 @@
+# 環境與快取（uv sync 會重建）
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# 資料、中間產物、輸出（體積大或由程式產生）
+/data/
+/runs/
+/submissions/
+
+# 官方資料集附的樣本（部分測試會用到，不隨 repo 散布；見 README 第 8 節）
+/tests/fixtures/sample_train_A.csv
+
+# 批次腳本開的 git worktree
+/.worktrees/
+
+# 偽標籤程式寫在自己旁邊的輸出（S6）
+/analysis/qpl_labels_f*.json
+
+# S6 產生的偽標籤（S6(a) 複製到這裡）
+/configs/khead_rounds/e94_qpl_f*.json

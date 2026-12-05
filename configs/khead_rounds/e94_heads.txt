@@ -1,0 +1,6 @@
+# 新題讀棋用的頭：2 個偽標籤比對頭，加上 2 個官方候選加訓頭（同一個存檔換名字，用來核對讀法）。
+# name=checkpoint，一行一個。
+e94qplp0f0=runs/20261123-082025_player_e94-qpl-p0f0-move-M_A-s71/step10000.pth
+e94qplp0f5=runs/20261123-085102_player_e94-qpl-p0f5-move-M_A-s71/step10000.pth
+e25k71mp0f0=runs/20261119-232142_player_e25-k71-p0f0-move-M_A-s71/step10000.pth
+e25k71mp0f5=runs/20261119-234041_player_e25-k71-p0f5-move-M_A-s71/step10000.pth

@@ -1,0 +1,51 @@
+[project]
+name = "aicup-go"
+version = "0.1.0"
+description = "AI CUP 2026 Go competition, task 1: player identification (TEAM_11092)"
+authors = [
+    { name = "TEAM_11092" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "lightgbm>=4.7.0",
+    "numpy>=2.5.3",
+    "scikit-learn>=1.9.1",
+    "torch==2.14.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.16,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint.per-file-ignores]
+"analysis/kh.py" = ["RUF059"]
+"analysis/kx.py" = ["F841", "RUF046", "S110", "SIM113"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# keep test temp dirs only for failed tests
+tmp_path_retention_policy = "failed"
+markers = ["slow: long-running tests (e.g. differential tests on real games)"]
+# sgfmill 1.1.1 has an invalid escape in a docstring
+filterwarnings = ["ignore::SyntaxWarning"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "ruff>=0.16.8",
+    "sgfmill>=1.1.1",
+]
+
+# PyTorch comes from its own index so every machine installs the same CUDA 13.0 build
+# (CUDA 13.0 needs an NVIDIA driver >= 580).
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu130" }]

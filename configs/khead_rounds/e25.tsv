@@ -1,0 +1,10 @@
+# 官方候選加訓的比對頭（8 個）：每個頭把一池的官方候選（candidates2）當作額外的訓練身分（0＝Public、1＝Private），
+# 每位候選留出第 f 盤（f0／f5）不訓練，所以每個身分 9 盤（--ext-short：盤數不夠時重複使用）。每列：名字<TAB>kg_head train 的參數。
+e25-k71-p0f0	--crop 24,96 --mixup 0.4 --seed 71 --steps 10000 --save-steps 10000 --host-moves --more-moves runs/20261117-015346_khead-more-ma-k2 --ext-moves runs/official2-moves --ext-pool 0 --ext-holdout 0 --ext-short
+e25-k71-p0f5	--crop 24,96 --mixup 0.4 --seed 71 --steps 10000 --save-steps 10000 --host-moves --more-moves runs/20261117-015346_khead-more-ma-k2 --ext-moves runs/official2-moves --ext-pool 0 --ext-holdout 5 --ext-short
+e25-k71-p1f0	--crop 24,96 --mixup 0.4 --seed 71 --steps 10000 --save-steps 10000 --host-moves --more-moves runs/20261117-015346_khead-more-ma-k2 --ext-moves runs/official2-moves --ext-pool 1 --ext-holdout 0 --ext-short
+e25-k71-p1f5	--crop 24,96 --mixup 0.4 --seed 71 --steps 10000 --save-steps 10000 --host-moves --more-moves runs/20261117-015346_khead-more-ma-k2 --ext-moves runs/official2-moves --ext-pool 1 --ext-holdout 5 --ext-short
+e25-t74-p0f0	--crop 24,96 --mixup 0.4 --seed 74 --temporal 2 --steps 10000 --save-steps 10000 --host-moves --more-moves runs/20261117-015346_khead-more-ma-k2 --ext-moves runs/official2-moves --ext-pool 0 --ext-holdout 0 --ext-short
+e25-t74-p0f5	--crop 24,96 --mixup 0.4 --seed 74 --temporal 2 --steps 10000 --save-steps 10000 --host-moves --more-moves runs/20261117-015346_khead-more-ma-k2 --ext-moves runs/official2-moves --ext-pool 0 --ext-holdout 5 --ext-short
+e25-t74-p1f0	--crop 24,96 --mixup 0.4 --seed 74 --temporal 2 --steps 10000 --save-steps 10000 --host-moves --more-moves runs/20261117-015346_khead-more-ma-k2 --ext-moves runs/official2-moves --ext-pool 1 --ext-holdout 0 --ext-short
+e25-t74-p1f5	--crop 24,96 --mixup 0.4 --seed 74 --temporal 2 --steps 10000 --save-steps 10000 --host-moves --more-moves runs/20261117-015346_khead-more-ma-k2 --ext-moves runs/official2-moves --ext-pool 1 --ext-holdout 5 --ext-short

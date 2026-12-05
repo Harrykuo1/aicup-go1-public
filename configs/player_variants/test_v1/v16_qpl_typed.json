@@ -1,0 +1,45 @@
+{
+ "label": "v16-qpl-typed",
+ "note": "最後一版：v16_qpl.json 的組合，加上依盤數分接與前 10 名內二次排序（e86），再照題型排除（pools 的參數）。",
+ "a0346": {
+  "base": "v14-gate",
+  "base config": "configs/player_variants/test_v1/v16_qpl.json",
+  "base config sha256": "b2af0dca6c05ad69fa9250a4b331baeddce557a9554ded2c39ab4668e2b6c82c",
+  "pools": {
+   "pub": {
+    "T": 0.3,
+    "iters": 30,
+    "damp": 0.5,
+    "rho_mm": 0.5,
+    "rho_13": 0.6,
+    "rho_11": 0.5,
+    "rho_12_15": 1.0,
+    "rule R5 sim mean top-1 changes": 12.629999999999999
+   },
+   "priv": {
+    "T": 0.3,
+    "iters": 30,
+    "damp": 0.5,
+    "rho_mm": 0.5,
+    "rho_13": 0.6,
+    "rho_11": 0.5,
+    "rho_12_15": 1.0,
+    "rule R5 sim mean top-1 changes": 12.185
+   }
+  },
+  "e86": {
+   "R7 weights": {
+    "pub": 0.3,
+    "priv": 0.2
+   },
+   "profile": "runs/20261123-020410_e0186/profile/r7_profile_sur.npz",
+   "profile sha256": "90edb8fa4148389d3c27c4b2cc42a3d92897d54a0ecbfc24d7366f8eb155e30d",
+   "maxsim member": "e86maxsim",
+   "drop prefix": [
+    "kg-head:e25",
+    "matrix:e94qpl"
+   ],
+   "expect dropped": 4
+  }
+ }
+}

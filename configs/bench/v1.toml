@@ -1,0 +1,29 @@
+# bench-v1 settings: how the training set is split into folds and practice questions.
+# Changing any value changes the questions: bump the bench major version.
+
+version = "1.0"
+seed = 20260924
+
+# Players with at least this many black games can be player-identification candidates.
+heavy_min_black = 120
+# The most active heavy players (by total games) always stay in training.
+n_anchors = 81
+
+# player: 100 black reference games per candidate, one query of 5/10/15/20 black games.
+player_refs = 100
+query_sizes = [5, 10, 15, 20]
+# Black games held out per heavy member of a fold for warm player questions (refs + 20 queries).
+warm_player_hold = 120
+
+# rank: subjects per level per fold; up to half are the fold's heavy members.
+rank_subjects_per_level = 80
+rank_heavy_per_level = 40
+# Non-heavy subjects need this many games in one colour and this many games in total.
+rank_min_color_games = 20
+rank_min_total_games = 21
+
+# Question sets per layer: each episode has a pub file and a priv file.
+player_cold_episodes = 2
+player_warm_episodes = 1
+rank_cold_episodes = 4
+rank_warm_episodes = 2
